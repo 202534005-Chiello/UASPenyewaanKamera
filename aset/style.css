@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #1e293b;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+/* Link menjadi tombol */
+/* Tombol utama */
+a {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #3158aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 3px 0;
+}
+
+a:hover {
+    background-color: #6c8ed8;
+}
+
+/* Tombol Edit */
+a.edit {
+    background-color: #f59e0b;
+}
+
+a.edit:hover {
+    background-color: #d97706;
+}
+
+/* Tombol Hapus */
+a.hapus {
+    background-color: #64748b;
+}
+
+a.hapus:hover {
+    background-color: #475569;
+}
+
+/* Menu dashboard */
+ul {
+    list-style: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Tombol */
+button {
+    padding: 10px 18px;
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #334155;
+}
+
+/* Form */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
